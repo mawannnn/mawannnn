@@ -25,9 +25,7 @@
 <p align="center">
   <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=mawannnn&theme=radical&radius=10" alt="mawannnn's Activity Graph" />
 </p>
-<div align="center">
-  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
-</div>
+<!-- 3D City removed: profile-3d-city.svg not found in repo -->
 
 
 ## 🛠️ Languages & Tools
