@@ -70,11 +70,6 @@
 
 </p>
 
-<p align="center">
-  <a href="https://github.com/mawannnn">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mawannnn&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
 
 ## 💬 Quote
 > Stay curious.
