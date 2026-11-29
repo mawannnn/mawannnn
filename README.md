@@ -15,7 +15,7 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <a href="https://github.com/mawannnn">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mawannnn&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="mawannnn's GitHub Stats" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mawannnn&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="mawannnn's GitHub Stats" />
   </a>
   <img src="https://streak-stats.demolab.com/?user=mawannnn&theme=radical&hide_border=true&cache_seconds=86400" alt="mawannnn's GitHub Streak" width="49%" />
 </p>
@@ -72,7 +72,7 @@
 
 <p align="center">
   <a href="https://github.com/mawannnn">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mawannnn&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mawannnn&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
